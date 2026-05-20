@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - PULSE Media</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700;800;900&family=Changa:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style id="dynamic-color-styles">
+        @layer base {
+            :root {
+                --palette-primary: #1E3A8A;
+                --palette-secondary: #F59E0B;
+                --background-default: #F8FAFC;
+                --background-paper: #FFFFFF;
+                --text-primary: #0F172A;
+                --text-secondary: #64748B;
+                --text-tertiary: #FFFFFF;
+                --borders-main: #E2E8F0;
+            }
+
+            :dir(ltr) {
+                font-family: 'Lexend Deca', system-ui, sans-serif;
+            }
+
+            :dir(rtl) {
+                font-family: 'Changa', system-ui, sans-serif;
+            }
+        }
+
+        .bg-cp_palette_primary {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .bg-cp_palette_secondary {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .bg-cp_background_default {
+            background-color: var(--background-default) !important;
+        }
+
+        .bg-cp_background_paper {
+            background-color: var(--background-paper) !important;
+        }
+
+        .text-cp_text_primary {
+            color: var(--text-primary) !important;
+        }
+
+        .text-cp_text_secondary {
+            color: var(--text-secondary) !important;
+        }
+
+        .text-cp_text_tertiary {
+            color: var(--text-tertiary) !important;
+        }
+
+        .border-cp_borders_main {
+            border-color: var(--borders-main) !important;
+        }
+
+        .hover\:bg-cp_palette_primary:hover {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .hover\:bg-cp_palette_secondary:hover {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .hover\:text-cp_text_primary:hover {
+            color: var(--text-primary) !important;
+        }
+
+        .hover\:text-cp_text_secondary:hover {
+            color: var(--text-secondary) !important;
+        }
+
+        .hover\:text-cp_text_tertiary:hover {
+            color: var(--text-tertiary) !important;
+        }
+
+        .hover\:border-cp_borders_main:hover {
+            border-color: var(--borders-main) !important;
+        }
+
+        .text-cp_palette_primary {
+            color: var(--palette-primary) !important;
+        }
+
+        .border-cp_palette_primary {
+            border-color: var(--palette-primary) !important;
+        }
+
+        .hover\:text-cp_palette_primary:hover {
+            color: var(--palette-primary) !important;
+        }
+
+        .focus\:border-cp_palette_primary:focus {
+            border-color: var(--palette-primary) !important;
+        }
+    </style>
+</head>
+
+<body class="bg-cp_background_default">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="bg-cp_background_paper border-b-4 border-cp_palette_primary fixed w-full top-0 z-50">
+            <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="bg-cp_palette_primary p-2">
+                        <img src="https://picsum.photos/seed/pulse-logo-b/32/32" alt="PULSE Logo" class="h-8 w-8">
+                    </div>
+                    <span class="text-2xl font-black text-cp_palette_primary tracking-tight">PULSE</span>
+                </a>
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>HOME</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>ABOUT</span></a>
+                    <a href="portfolio.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>WORK</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>SERVICES</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-5 py-2 font-bold text-sm hover:bg-cp_palette_secondary hover:text-cp_text_primary"><span>GET
+                            A QUOTE</span></a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden border-2 border-cp_palette_primary p-2">
+                    <img src="https://picsum.photos/seed/menu-b/28/28" alt="Menu" class="h-7 w-7">
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden border-t-2 border-cp_palette_primary">
+                <div class="flex flex-col">
+                    <a href="index.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>HOME</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>ABOUT</span></a>
+                    <a href="portfolio.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>WORK</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>SERVICES</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-6 py-3 font-bold text-sm"><span>GET A
+                            QUOTE</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Banner -->
+        <section class="bg-cp_palette_primary pt-24">
+            <div class="max-w-7xl mx-auto px-6 py-16" data-animate="fade-up">
+                <div class="border-4 border-cp_palette_secondary p-8 md:p-12">
+                    <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// LET'S TALK</span>
+                    <h1 class="text-5xl md:text-7xl font-black text-cp_text_tertiary mt-4 leading-none">CONTACT<br>US
+                    </h1>
+                    <p class="text-cp_text_tertiary mt-6 text-lg opacity-80 max-w-lg">Ready to launch your next
+                        breakthrough
+                        campaign? We are one message away.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form & Info - Split Layout -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-0 border-4 border-cp_text_primary">
+                    <!-- Form - Left Side (3 cols) -->
+                    <div class="lg:col-span-3 p-6 md:p-10 border-r-0 lg:border-r-4 border-cp_text_primary"
+                        data-animate="fade-right">
+                        <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// FREE STRATEGY
+                            SESSION</span>
+                        <h2 class="text-cp_text_primary font-black text-3xl mt-2">TELL US ABOUT YOUR BRAND</h2>
+                        <p class="text-cp_text_secondary mt-2 mb-8">We will respond within 24 hours with a custom
+                            strategy
+                            proposal.</p>
+                        <div class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label
+                                        class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>FIRST
+                                            NAME</span></label>
+                                    <input type="text" placeholder="Jane"
+                                        class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_primary focus:outline-none focus:border-cp_palette_primary font-bold">
+                                </div>
+                                <div>
+                                    <label
+                                        class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>LAST
+                                            NAME</span></label>
+                                    <input type="text" placeholder="Smith"
+                                        class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_primary focus:outline-none focus:border-cp_palette_primary font-bold">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>EMAIL
+                                        ADDRESS</span></label>
+                                <input type="email" placeholder="jane@company.com"
+                                    class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_primary focus:outline-none focus:border-cp_palette_primary font-bold">
+                            </div>
+                            <div>
+                                <label class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>COMPANY
+                                        NAME</span></label>
+                                <input type="text" placeholder="Acme Inc."
+                                    class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_primary focus:outline-none focus:border-cp_palette_primary font-bold">
+                            </div>
+                            <div>
+                                <label class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>MONTHLY
+                                        AD BUDGET</span></label>
+                                <select
+                                    class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_secondary focus:outline-none focus:border-cp_palette_primary font-bold">
+                                    <option><span>Select your budget range</span></option>
+                                    <option><span>Under $5,000</span></option>
+                                    <option><span>$5,000 - $15,000</span></option>
+                                    <option><span>$15,000 - $50,000</span></option>
+                                    <option><span>$50,000+</span></option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>SERVICE
+                                        INTERESTED IN</span></label>
+                                <select
+                                    class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_secondary focus:outline-none focus:border-cp_palette_primary font-bold">
+                                    <option><span>Select a service</span></option>
+                                    <option><span>Social Media Advertising</span></option>
+                                    <option><span>Content Strategy & Creation</span></option>
+                                    <option><span>Brand Identity & Design</span></option>
+                                    <option><span>Analytics & Performance Reporting</span></option>
+                                    <option><span>Influencer Marketing</span></option>
+                                    <option><span>SEO & SEM</span></option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-cp_text_primary font-black text-xs tracking-widest block mb-2"><span>YOUR
+                                        GOALS</span></label>
+                                <textarea rows="4"
+                                    placeholder="Describe your marketing goals, challenges, and what success looks like..."
+                                    class="w-full px-4 py-3 border-2 border-cp_text_primary bg-cp_background_default text-cp_text_primary focus:outline-none focus:border-cp_palette_primary font-bold resize-none"></textarea>
+                            </div>
+                            <button type="submit"
+                                class="w-full bg-cp_palette_primary text-cp_text_tertiary py-4 font-black border-2 border-cp_palette_primary hover:bg-cp_palette_secondary hover:text-cp_text_primary transition-colors">
+                                <span>REQUEST FREE STRATEGY SESSION</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Info - Right Side (2 cols) -->
+                    <div class="lg:col-span-2 bg-cp_palette_primary" data-animate="fade-left">
+                        <div class="p-6 md:p-10">
+                            <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// GET IN
+                                TOUCH</span>
+                            <h2 class="text-cp_text_tertiary font-black text-2xl mt-2 mb-8">REACH US DIRECTLY</h2>
+                            <div class="space-y-0">
+                                <!-- Address -->
+                                <div class="flex items-start gap-4 py-5 border-b-2 border-white/20">
+                                    <div class="bg-cp_palette_secondary p-2 shrink-0">
+                                        <img src="https://picsum.photos/seed/brut-loc/20/20" alt="Location"
+                                            class="h-5 w-5">
+                                    </div>
+                                    <div>
+                                        <span
+                                            class="text-cp_palette_secondary font-black text-xs tracking-widest block">ADDRESS</span>
+                                        <span class="text-cp_text_tertiary text-sm font-semibold opacity-80">456
+                                            Creative
+                                            Blvd, Suite 200, Los Angeles, CA 90028</span>
+                                    </div>
+                                </div>
+                                <!-- Phone -->
+                                <div class="flex items-start gap-4 py-5 border-b-2 border-white/20">
+                                    <div class="bg-cp_palette_secondary p-2 shrink-0">
+                                        <img src="https://picsum.photos/seed/brut-ph/20/20" alt="Phone" class="h-5 w-5">
+                                    </div>
+                                    <div>
+                                        <span
+                                            class="text-cp_palette_secondary font-black text-xs tracking-widest block">PHONE</span>
+                                        <span class="text-cp_text_tertiary text-sm font-semibold opacity-80">+1 (323)
+                                            555-0456</span>
+                                    </div>
+                                </div>
+                                <!-- Email -->
+                                <div class="flex items-start gap-4 py-5 border-b-2 border-white/20">
+                                    <div class="bg-cp_palette_secondary p-2 shrink-0">
+                                        <img src="https://picsum.photos/seed/brut-em/20/20" alt="Email" class="h-5 w-5">
+                                    </div>
+                                    <div>
+                                        <span
+                                            class="text-cp_palette_secondary font-black text-xs tracking-widest block">EMAIL</span>
+                                        <span
+                                            class="text-cp_text_tertiary text-sm font-semibold opacity-80">hello@pulsemedia.co</span>
+                                    </div>
+                                </div>
+                                <!-- Hours -->
+                                <div class="flex items-start gap-4 py-5 border-b-2 border-white/20">
+                                    <div class="bg-cp_palette_secondary p-2 shrink-0">
+                                        <img src="https://picsum.photos/seed/brut-clk/20/20" alt="Hours"
+                                            class="h-5 w-5">
+                                    </div>
+                                    <div>
+                                        <span
+                                            class="text-cp_palette_secondary font-black text-xs tracking-widest block">HOURS</span>
+                                        <span class="text-cp_text_tertiary text-sm font-semibold opacity-80">Mon-Fri:
+                                            9AM -
+                                            7PM</span>
+                                        <span class="text-cp_text_tertiary text-sm font-semibold opacity-80 block">Sat:
+                                            10AM
+                                            - 2PM</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Social -->
+                            <div class="mt-8">
+                                <span
+                                    class="text-cp_palette_secondary font-black text-xs tracking-widest block mb-4">FOLLOW
+                                    US</span>
+                                <div class="flex gap-3">
+                                    <a href="#"
+                                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                                            src="https://picsum.photos/seed/soc-fb-b/20/20" alt="Facebook"
+                                            class="h-5 w-5"></a>
+                                    <a href="#"
+                                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                                            src="https://picsum.photos/seed/soc-ig-b/20/20" alt="Instagram"
+                                            class="h-5 w-5"></a>
+                                    <a href="#"
+                                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                                            src="https://picsum.photos/seed/soc-li-b/20/20" alt="LinkedIn"
+                                            class="h-5 w-5"></a>
+                                    <a href="#"
+                                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                                            src="https://picsum.photos/seed/soc-tt-b/20/20" alt="TikTok"
+                                            class="h-5 w-5"></a>
+                                </div>
+                            </div>
+                            <!-- Map -->
+                            <div class="mt-8 border-2 border-white/20">
+                                <img src="https://picsum.photos/seed/brut-map/600/250" alt="Office Location"
+                                    class="w-full h-48 object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section - Stacked Blocks -->
+        <section class="bg-cp_background_paper border-y-4 border-cp_text_primary">
+            <div class="max-w-7xl mx-auto">
+                <div class="p-6 md:p-10" data-animate="fade-up">
+                    <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// FAQ</span>
+                    <h2 class="text-4xl md:text-5xl font-black text-cp_text_primary mt-2">COMMON QUESTIONS</h2>
+                </div>
+                <div data-stagger-group="fade-up">
+                    <!-- Q1 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 hover:bg-cp_palette_primary group transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-start gap-4">
+                            <span class="text-cp_palette_secondary font-black text-3xl shrink-0">Q</span>
+                            <div>
+                                <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">
+                                    HOW
+                                    QUICKLY CAN YOU LAUNCH A CAMPAIGN?</h3>
+                                <p
+                                    class="text-cp_text_secondary mt-3 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                    Most campaigns go live within 2 weeks of onboarding. Our onboarding process is
+                                    streamlined to get from strategy approval to ad launch as quickly as possible.
+                                    Complex
+                                    campaigns involving influencer partnerships or large-scale content production may
+                                    take
+                                    3-4 weeks, but we always prioritize speed without sacrificing quality.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q2 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 hover:bg-cp_palette_primary group transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-start gap-4">
+                            <span class="text-cp_palette_secondary font-black text-3xl shrink-0">Q</span>
+                            <div>
+                                <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">
+                                    WHAT'S
+                                    THE MINIMUM AD BUDGET YOU WORK WITH?</h3>
+                                <p
+                                    class="text-cp_text_secondary mt-3 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                    We typically work with brands spending $5,000+ monthly on ads. This threshold
+                                    ensures we
+                                    have enough budget to run meaningful tests, optimize effectively, and deliver the
+                                    ROI
+                                    our clients expect. That said, we have worked with startups at lower budgets on
+                                    case-by-case bases.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q3 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 hover:bg-cp_palette_primary group transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-start gap-4">
+                            <span class="text-cp_palette_secondary font-black text-3xl shrink-0">Q</span>
+                            <div>
+                                <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">DO
+                                    YOU
+                                    REQUIRE LONG-TERM CONTRACTS?</h3>
+                                <p
+                                    class="text-cp_text_secondary mt-3 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                    No. We work on month-to-month agreements because we believe our results should keep
+                                    you,
+                                    not a contract. We do offer discounted rates for 6-month and 12-month commitments,
+                                    but
+                                    we never lock clients in. Our 98% retention rate is built on performance, not
+                                    paperwork.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q4 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 hover:bg-cp_palette_primary group transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-start gap-4">
+                            <span class="text-cp_palette_secondary font-black text-3xl shrink-0">Q</span>
+                            <div>
+                                <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">
+                                    HOW DO
+                                    YOU REPORT RESULTS?</h3>
+                                <p
+                                    class="text-cp_text_secondary mt-3 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                    Weekly performance reports with real-time dashboard access. Every metric that
+                                    matters is
+                                    tracked — spend, impressions, clicks, conversions, CPA, ROAS — and we include
+                                    strategic
+                                    recommendations with each report. No vanity metrics, no fluff, just the numbers that
+                                    drive decisions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Q5 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-b-2 border-cp_text_primary p-6 md:p-10 hover:bg-cp_palette_primary group transition-colors">
+                        <div class="flex flex-col md:flex-row md:items-start gap-4">
+                            <span class="text-cp_palette_secondary font-black text-3xl shrink-0">Q</span>
+                            <div>
+                                <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">
+                                    WHICH
+                                    PLATFORMS DO YOU SPECIALIZE IN?</h3>
+                                <p
+                                    class="text-cp_text_secondary mt-3 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                    We are certified partners with Meta (Facebook/Instagram), TikTok, LinkedIn, and
+                                    Google.
+                                    We also run campaigns on X (Twitter), Pinterest, Snapchat, and emerging platforms.
+                                    Our
+                                    team stays ahead of platform updates and algorithm changes so your campaigns always
+                                    leverage the latest features and best practices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cp_palette_primary border-t-4 border-cp_palette_secondary">
+        <div class="max-w-7xl mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="bg-cp_palette_secondary p-2">
+                            <img src="https://picsum.photos/seed/pulse-logo-b/32/32" alt="PULSE Logo" class="h-8 w-8">
+                        </div>
+                        <span class="text-xl font-black text-cp_text_tertiary">PULSE</span>
+                    </div>
+                    <p class="text-cp_text_tertiary opacity-60 font-semibold text-sm">Data-driven marketing and social
+                        media advertising that turns clicks into customers and brands into movements.</p>
+                </div>
+                <div>
+                    <h4 class="text-cp_palette_secondary font-black text-sm mb-4 tracking-widest">NAVIGATION</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="index.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Home</span></a>
+                        <a href="about.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>About</span></a>
+                        <a href="portfolio.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Work</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Services</span></a>
+                        <a href="contact.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Contact</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_palette_secondary font-black text-sm mb-4 tracking-widest">SERVICES</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Social
+                                Media Ads</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Content
+                                Strategy</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Brand
+                                Identity</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Analytics</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_palette_secondary font-black text-sm mb-4 tracking-widest">CONTACT</h4>
+                    <div class="flex flex-col gap-3">
+                        <span class="text-cp_text_tertiary opacity-60 font-semibold text-sm">456 Creative Blvd, Suite
+                            200<br>Los Angeles, CA 90028</span>
+                        <span class="text-cp_text_tertiary opacity-60 font-semibold text-sm">+1 (323) 555-0456</span>
+                        <span class="text-cp_text_tertiary opacity-60 font-semibold text-sm">hello@pulsemedia.co</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t-2 border-white/20 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span class="text-cp_text_tertiary opacity-40 text-sm font-bold">2024 PULSE MEDIA. ALL RIGHTS
+                    RESERVED.</span>
+                <div class="flex gap-3">
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-fb-b/20/20" alt="Facebook" class="h-5 w-5"></a>
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-ig-b/20/20" alt="Instagram" class="h-5 w-5"></a>
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-li-b/20/20" alt="LinkedIn" class="h-5 w-5"></a>
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-tt-b/20/20" alt="TikTok" class="h-5 w-5"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            var animationTypes = {
+                'fade-up': { translateY: [60, 0], opacity: [0, 1] },
+                'fade-down': { translateY: [-60, 0], opacity: [0, 1] },
+                'fade-left': { translateX: [-60, 0], opacity: [0, 1] },
+                'fade-right': { translateX: [60, 0], opacity: [0, 1] },
+                'scale-up': { scale: [0.8, 1], opacity: [0, 1] },
+                'fade-in': { opacity: [0, 1] }
+            };
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                el.style.opacity = '0';
+            });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                group.querySelectorAll('[data-stagger-item]').forEach(function (item) {
+                    item.style.opacity = '0';
+                });
+            });
+
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var el = entry.target;
+                        var type = el.getAttribute('data-animate');
+                        var delay = parseInt(el.getAttribute('data-delay') || '0');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: el,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 800,
+                            easing: 'easeOutExpo',
+                            delay: delay
+                        });
+
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                observer.observe(el);
+            });
+
+            var staggerObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var group = entry.target;
+                        var type = group.getAttribute('data-stagger-group') || 'fade-up';
+                        var items = group.querySelectorAll('[data-stagger-item]');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: items,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 800,
+                            easing: 'easeOutExpo',
+                            delay: anime.stagger(120)
+                        });
+
+                        staggerObserver.unobserve(group);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                staggerObserver.observe(group);
+            });
+        });
+    </script>
+</body>
+
+</html>

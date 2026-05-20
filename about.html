@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - PULSE Media</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700;800;900&family=Changa:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style id="dynamic-color-styles">
+        @layer base {
+            :root {
+                --palette-primary: #1E3A8A;
+                --palette-secondary: #F59E0B;
+                --background-default: #F8FAFC;
+                --background-paper: #FFFFFF;
+                --text-primary: #0F172A;
+                --text-secondary: #64748B;
+                --text-tertiary: #FFFFFF;
+                --borders-main: #E2E8F0;
+            }
+
+            :dir(ltr) {
+                font-family: 'Lexend Deca', system-ui, sans-serif;
+            }
+
+            :dir(rtl) {
+                font-family: 'Changa', system-ui, sans-serif;
+            }
+        }
+
+        .bg-cp_palette_primary {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .bg-cp_palette_secondary {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .bg-cp_background_default {
+            background-color: var(--background-default) !important;
+        }
+
+        .bg-cp_background_paper {
+            background-color: var(--background-paper) !important;
+        }
+
+        .text-cp_text_primary {
+            color: var(--text-primary) !important;
+        }
+
+        .text-cp_text_secondary {
+            color: var(--text-secondary) !important;
+        }
+
+        .text-cp_text_tertiary {
+            color: var(--text-tertiary) !important;
+        }
+
+        .border-cp_borders_main {
+            border-color: var(--borders-main) !important;
+        }
+
+        .hover\:bg-cp_palette_primary:hover {
+            background-color: var(--palette-primary) !important;
+        }
+
+        .hover\:bg-cp_palette_secondary:hover {
+            background-color: var(--palette-secondary) !important;
+        }
+
+        .hover\:text-cp_text_primary:hover {
+            color: var(--text-primary) !important;
+        }
+
+        .hover\:text-cp_text_secondary:hover {
+            color: var(--text-secondary) !important;
+        }
+
+        .hover\:text-cp_text_tertiary:hover {
+            color: var(--text-tertiary) !important;
+        }
+
+        .hover\:border-cp_borders_main:hover {
+            border-color: var(--borders-main) !important;
+        }
+
+        .text-cp_palette_primary {
+            color: var(--palette-primary) !important;
+        }
+
+        .border-cp_palette_primary {
+            border-color: var(--palette-primary) !important;
+        }
+
+        .hover\:text-cp_palette_primary:hover {
+            color: var(--palette-primary) !important;
+        }
+
+        .focus\:border-cp_palette_primary:focus {
+            border-color: var(--palette-primary) !important;
+        }
+    </style>
+</head>
+
+<body class="bg-cp_background_default">
+
+    <!-- Navbar -->
+    <header>
+        <nav class="bg-cp_background_paper border-b-4 border-cp_palette_primary fixed w-full top-0 z-50">
+            <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="bg-cp_palette_primary p-2">
+                        <img src="https://picsum.photos/seed/pulse-logo-b/32/32" alt="PULSE Logo" class="h-8 w-8">
+                    </div>
+                    <span class="text-2xl font-black text-cp_palette_primary tracking-tight">PULSE</span>
+                </a>
+                <div class="hidden md:flex items-center gap-1">
+                    <a href="index.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>HOME</span></a>
+                    <a href="about.html"
+                        class="bg-cp_palette_primary text-cp_text_tertiary px-5 py-2 font-bold text-sm hover:bg-cp_palette_secondary hover:text-cp_text_primary"><span>ABOUT</span></a>
+                    <a href="portfolio.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>WORK</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-transparent hover:border-cp_palette_primary"><span>SERVICES</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_secondary text-cp_text_primary px-5 py-2 font-bold text-sm border-2 border-cp_palette_secondary hover:bg-cp_background_paper"><span>GET
+                            A QUOTE</span></a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden border-2 border-cp_palette_primary p-2">
+                    <img src="https://picsum.photos/seed/menu-b/28/28" alt="Menu" class="h-7 w-7">
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden border-t-2 border-cp_palette_primary">
+                <div class="flex flex-col">
+                    <a href="index.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>HOME</span></a>
+                    <a href="about.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main bg-cp_palette_primary text-cp_text_tertiary"><span>ABOUT</span></a>
+                    <a href="portfolio.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>WORK</span></a>
+                    <a href="services.html"
+                        class="text-cp_text_primary px-6 py-3 font-bold text-sm border-b border-cp_borders_main"><span>SERVICES</span></a>
+                    <a href="contact.html"
+                        class="bg-cp_palette_secondary text-cp_text_primary px-6 py-3 font-bold text-sm"><span>GET A
+                            QUOTE</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Banner - Brutalist Title Block -->
+        <section class="bg-cp_palette_primary pt-24">
+            <div class="max-w-7xl mx-auto px-6 py-16" data-animate="fade-up">
+                <div class="border-4 border-cp_palette_secondary p-8 md:p-12">
+                    <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// WHO WE ARE</span>
+                    <h1 class="text-5xl md:text-7xl font-black text-cp_text_tertiary mt-4 leading-none">ABOUT<br>PULSE
+                    </h1>
+                    <p class="text-cp_text_tertiary mt-6 text-lg opacity-80 max-w-lg">The creative minds and data geeks
+                        behind the campaigns that break the internet.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story Timeline - Vertical Brutalist -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// OUR JOURNEY</span>
+                    <h2 class="text-4xl md:text-5xl font-black text-cp_text_primary mt-2">FROM SIDE PROJECT<br>TO
+                        POWERHOUSE
+                    </h2>
+                </div>
+                <div data-stagger-group="fade-up" class="border-l-4 border-cp_palette_primary ml-4 md:ml-8 space-y-0">
+                    <!-- Timeline Item 1 -->
+                    <div data-stagger-item class="relative pl-8 md:pl-16 pb-12">
+                        <div
+                            class="absolute left-0 top-0 -translate-x-1/2 bg-cp_palette_secondary w-6 h-6 border-2 border-cp_text_primary">
+                        </div>
+                        <div class="border-2 border-cp_text_primary p-6 md:p-8 bg-cp_background_paper">
+                            <span class="text-cp_palette_primary font-black text-sm">2016</span>
+                            <h3 class="text-cp_text_primary font-black text-2xl mt-2">THE BEGINNING</h3>
+                            <p class="text-cp_text_secondary mt-3">Pulse Media was born when two friends — a creative
+                                director and a performance marketer — realized that most agencies were either all
+                                creativity
+                                and no data, or all data and no soul. They set out to build an agency that fused both:
+                                scroll-stopping creative backed by razor-sharp analytics. Starting from a small
+                                apartment in
+                                Los Angeles with just three clients, they built campaigns that did not just look good —
+                                they
+                                performed.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 2 -->
+                    <div data-stagger-item class="relative pl-8 md:pl-16 pb-12">
+                        <div
+                            class="absolute left-0 top-0 -translate-x-1/2 bg-cp_palette_secondary w-6 h-6 border-2 border-cp_text_primary">
+                        </div>
+                        <div class="border-2 border-cp_text_primary p-6 md:p-8 bg-cp_palette_primary">
+                            <span class="text-cp_palette_secondary font-black text-sm">2018</span>
+                            <h3 class="text-cp_text_tertiary font-black text-2xl mt-2">RAPID GROWTH</h3>
+                            <p class="text-cp_text_tertiary mt-3 opacity-80">Word-of-mouth referrals fueled rapid
+                                growth.
+                                Within two years, the team expanded to 15 specialists across creative, strategy, and
+                                media
+                                buying. We landed our first million-dollar client and proved that our model worked at
+                                scale.
+                                Our client retention rate hit 95% and has never dropped below that since.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 3 -->
+                    <div data-stagger-item class="relative pl-8 md:pl-16 pb-12">
+                        <div
+                            class="absolute left-0 top-0 -translate-x-1/2 bg-cp_palette_secondary w-6 h-6 border-2 border-cp_text_primary">
+                        </div>
+                        <div class="border-2 border-cp_text_primary p-6 md:p-8 bg-cp_background_paper">
+                            <span class="text-cp_palette_primary font-black text-sm">2021</span>
+                            <h3 class="text-cp_text_primary font-black text-2xl mt-2">INDUSTRY RECOGNITION</h3>
+                            <p class="text-cp_text_secondary mt-3">We won our first major industry award for Best Social
+                                Media Campaign. Our ad spend under management crossed $5 million annually. The team grew
+                                to
+                                30+ experts, and we opened our second office in New York. Brands across e-commerce,
+                                SaaS,
+                                and fashion were knocking on our door.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 4 -->
+                    <div data-stagger-item class="relative pl-8 md:pl-16">
+                        <div
+                            class="absolute left-0 top-0 -translate-x-1/2 bg-cp_palette_secondary w-6 h-6 border-2 border-cp_text_primary">
+                        </div>
+                        <div class="border-2 border-cp_palette_secondary p-6 md:p-8 bg-cp_palette_primary">
+                            <span class="text-cp_palette_secondary font-black text-sm">2024 — PRESENT</span>
+                            <h3 class="text-cp_text_tertiary font-black text-2xl mt-2">THE POWERHOUSE</h3>
+                            <p class="text-cp_text_tertiary mt-3 opacity-80">Today, Pulse Media manages over $12 million
+                                in
+                                annual ad spend for brands across industries. Our team of 40+ experts combines
+                                AI-powered
+                                insights with human creativity to deliver results that matter. We have launched 350+
+                                campaigns and counting, with a 98% client retention rate that speaks louder than any
+                                award.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision - Side by Side Bold Blocks -->
+        <section class="bg-cp_palette_primary border-y-4 border-cp_palette_secondary">
+            <div class="max-w-7xl mx-auto">
+                <div data-stagger-group="scale-up" class="grid grid-cols-1 md:grid-cols-2">
+                    <div data-stagger-item class="p-10 md:p-14 border-r-0 md:border-r-4 border-cp_palette_secondary">
+                        <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// OUR MISSION</span>
+                        <h3 class="text-cp_text_tertiary font-black text-3xl mt-4">EMPOWER BRANDS WITH MARKETING THAT
+                            MATTERS</h3>
+                        <p class="text-cp_text_tertiary mt-4 opacity-70">We combine creative storytelling with
+                            data-driven
+                            precision to build campaigns that resonate with audiences, drive measurable business
+                            outcomes,
+                            and create lasting connections between brands and their customers. Every dollar of ad spend
+                            deserves a return, and we make sure it gets one.</p>
+                    </div>
+                    <div data-stagger-item class="p-10 md:p-14">
+                        <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// OUR VISION</span>
+                        <h3 class="text-cp_text_tertiary font-black text-3xl mt-4">REDEFINE THE AGENCY MODEL</h3>
+                        <p class="text-cp_text_tertiary mt-4 opacity-70">We envision a future where creativity and
+                            performance are not opposing forces — they are the ultimate partnership. Every brand,
+                            regardless
+                            of size, deserves access to world-class marketing that is transparent, accountable, and
+                            genuinely impactful in driving sustainable growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team - Offset Grid -->
+        <section class="bg-cp_background_default py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-12" data-animate="fade-up">
+                    <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// OUR PEOPLE</span>
+                    <h2 class="text-4xl md:text-5xl font-black text-cp_text_primary mt-2">THE TEAM BEHIND<br>THE MAGIC
+                    </h2>
+                </div>
+                <div data-stagger-group="fade-up" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Member 1 -->
+                    <div data-stagger-item
+                        class="border-2 border-cp_text_primary flex flex-col sm:flex-row hover:bg-cp_palette_primary group transition-colors">
+                        <img src="https://picsum.photos/seed/brut-tm1/300/300" alt="Alex Turner"
+                            class="w-full sm:w-48 h-48 object-cover border-b-2 sm:border-b-0 sm:border-r-2 border-cp_text_primary group-hover:border-cp_palette_secondary">
+                        <div class="p-6 flex flex-col justify-center">
+                            <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">ALEX
+                                TURNER</h3>
+                            <span
+                                class="text-cp_palette_primary font-bold text-sm group-hover:text-cp_palette_secondary">CO-FOUNDER
+                                & CREATIVE DIRECTOR</span>
+                            <p
+                                class="text-cp_text_secondary text-sm mt-2 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                12+ years shaping brand narratives for Fortune 500 companies and ambitious startups.</p>
+                        </div>
+                    </div>
+                    <!-- Member 2 -->
+                    <div data-stagger-item
+                        class="border-2 border-cp_text_primary flex flex-col sm:flex-row hover:bg-cp_palette_primary group transition-colors md:mt-8">
+                        <img src="https://picsum.photos/seed/brut-tm2/300/300" alt="Jordan Lee"
+                            class="w-full sm:w-48 h-48 object-cover border-b-2 sm:border-b-0 sm:border-r-2 border-cp_text_primary group-hover:border-cp_palette_secondary">
+                        <div class="p-6 flex flex-col justify-center">
+                            <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">JORDAN
+                                LEE
+                            </h3>
+                            <span
+                                class="text-cp_palette_primary font-bold text-sm group-hover:text-cp_palette_secondary">CO-FOUNDER
+                                & HEAD OF PERFORMANCE</span>
+                            <p
+                                class="text-cp_text_secondary text-sm mt-2 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                Data scientist turned media buyer who has managed $20M+ in ad spend with above-benchmark
+                                ROAS.</p>
+                        </div>
+                    </div>
+                    <!-- Member 3 -->
+                    <div data-stagger-item
+                        class="border-2 border-cp_text_primary flex flex-col sm:flex-row hover:bg-cp_palette_primary group transition-colors">
+                        <img src="https://picsum.photos/seed/brut-tm3/300/300" alt="Nina Patel"
+                            class="w-full sm:w-48 h-48 object-cover border-b-2 sm:border-b-0 sm:border-r-2 border-cp_text_primary group-hover:border-cp_palette_secondary">
+                        <div class="p-6 flex flex-col justify-center">
+                            <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">NINA
+                                PATEL
+                            </h3>
+                            <span
+                                class="text-cp_palette_primary font-bold text-sm group-hover:text-cp_palette_secondary">CONTENT
+                                STRATEGY LEAD</span>
+                            <p
+                                class="text-cp_text_secondary text-sm mt-2 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                Storyteller who crafts content ecosystems that build communities and drive organic
+                                engagement at scale.</p>
+                        </div>
+                    </div>
+                    <!-- Member 4 -->
+                    <div data-stagger-item
+                        class="border-2 border-cp_text_primary flex flex-col sm:flex-row hover:bg-cp_palette_primary group transition-colors md:mt-8">
+                        <img src="https://picsum.photos/seed/brut-tm4/300/300" alt="Carlos Mendez"
+                            class="w-full sm:w-48 h-48 object-cover border-b-2 sm:border-b-0 sm:border-r-2 border-cp_text_primary group-hover:border-cp_palette_secondary">
+                        <div class="p-6 flex flex-col justify-center">
+                            <h3 class="text-cp_text_primary font-black text-xl group-hover:text-cp_text_tertiary">CARLOS
+                                MENDEZ</h3>
+                            <span
+                                class="text-cp_palette_primary font-bold text-sm group-hover:text-cp_palette_secondary">ART
+                                DIRECTOR</span>
+                            <p
+                                class="text-cp_text_secondary text-sm mt-2 group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                Visual design expert who transforms brand identities into scroll-stopping visuals that
+                                command attention.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values - Bold Statement Blocks -->
+        <section class="bg-cp_background_paper border-y-4 border-cp_text_primary">
+            <div class="max-w-7xl mx-auto">
+                <div class="p-6 md:p-10" data-animate="fade-up">
+                    <span class="text-cp_palette_secondary font-black text-sm tracking-widest">// WHAT DRIVES US</span>
+                    <h2 class="text-4xl md:text-5xl font-black text-cp_text_primary mt-2">CORE VALUES</h2>
+                </div>
+                <div data-stagger-group="fade-up">
+                    <!-- Value 1 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-4 hover:bg-cp_palette_primary group transition-colors">
+                        <span class="text-cp_palette_secondary font-black text-5xl md:text-7xl leading-none">01</span>
+                        <div>
+                            <h3 class="text-cp_text_primary font-black text-2xl group-hover:text-cp_text_tertiary">
+                                CREATIVITY FIRST</h3>
+                            <p class="text-cp_text_secondary group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                The
+                                best results come from bold ideas. Every campaign starts with a creative spark that sets
+                                the
+                                foundation for performance. We never let data kill a good idea before it has a chance to
+                                prove itself.</p>
+                        </div>
+                    </div>
+                    <!-- Value 2 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-4 hover:bg-cp_palette_primary group transition-colors">
+                        <span class="text-cp_palette_secondary font-black text-5xl md:text-7xl leading-none">02</span>
+                        <div>
+                            <h3 class="text-cp_text_primary font-black text-2xl group-hover:text-cp_text_tertiary">
+                                DATA-DRIVEN</h3>
+                            <p class="text-cp_text_secondary group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                Gut
+                                feelings are not a strategy. We let data guide every decision, continuously testing and
+                                optimizing to maximize your return on investment. Numbers do not lie, and neither do we.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Value 3 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-4 hover:bg-cp_palette_primary group transition-colors">
+                        <span class="text-cp_palette_secondary font-black text-5xl md:text-7xl leading-none">03</span>
+                        <div>
+                            <h3 class="text-cp_text_primary font-black text-2xl group-hover:text-cp_text_tertiary">
+                                TRANSPARENCY</h3>
+                            <p class="text-cp_text_secondary group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                No
+                                hidden fees, no vanity metrics. We share real numbers, honest insights, and clear
+                                reports so
+                                you always know exactly where your budget goes and what it delivers.</p>
+                        </div>
+                    </div>
+                    <!-- Value 4 -->
+                    <div data-stagger-item
+                        class="border-t-2 border-cp_text_primary p-6 md:p-10 flex flex-col md:flex-row md:items-center gap-4 hover:bg-cp_palette_primary group transition-colors">
+                        <span class="text-cp_palette_secondary font-black text-5xl md:text-7xl leading-none">04</span>
+                        <div>
+                            <h3 class="text-cp_text_primary font-black text-2xl group-hover:text-cp_text_tertiary">REAL
+                                IMPACT</h3>
+                            <p class="text-cp_text_secondary group-hover:text-cp_text_tertiary group-hover:opacity-80">
+                                We
+                                measure success by the growth we drive for your business, not by likes or impressions.
+                                Revenue, leads, and conversions are what count. Everything else is noise.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="bg-cp_palette_secondary border-y-4 border-cp_text_primary">
+            <div class="max-w-7xl mx-auto px-6 py-16" data-animate="scale-up">
+                <div class="border-4 border-cp_text_primary p-8 md:p-12 text-center">
+                    <h2 class="text-4xl md:text-5xl font-black text-cp_text_primary">WANT TO WORK WITH US?</h2>
+                    <p class="text-cp_text_primary mt-4 max-w-xl mx-auto font-semibold opacity-80">We are always looking
+                        for
+                        ambitious brands ready to make noise. Let us create something extraordinary together.</p>
+                    <div class="flex flex-wrap justify-center gap-4 mt-8">
+                        <a href="contact.html"
+                            class="bg-cp_palette_primary text-cp_text_tertiary px-8 py-4 font-black border-2 border-cp_palette_primary hover:bg-cp_palette_primary"><span>START
+                                A PROJECT</span></a>
+                        <a href="portfolio.html"
+                            class="border-2 border-cp_text_primary text-cp_text_primary px-8 py-4 font-black hover:bg-cp_palette_primary hover:text-cp_palette_secondary"><span>SEE
+                                OUR WORK</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-cp_palette_primary border-t-4 border-cp_palette_secondary">
+        <div class="max-w-7xl mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="bg-cp_palette_secondary p-2">
+                            <img src="https://picsum.photos/seed/pulse-logo-b/32/32" alt="PULSE Logo" class="h-8 w-8">
+                        </div>
+                        <span class="text-xl font-black text-cp_text_tertiary">PULSE</span>
+                    </div>
+                    <p class="text-cp_text_tertiary opacity-60 font-semibold text-sm">Data-driven marketing and social
+                        media advertising that turns clicks into customers and brands into movements.</p>
+                </div>
+                <div>
+                    <h4 class="text-cp_palette_secondary font-black text-sm mb-4 tracking-widest">NAVIGATION</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="index.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Home</span></a>
+                        <a href="about.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>About</span></a>
+                        <a href="portfolio.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Work</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Services</span></a>
+                        <a href="contact.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Contact</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_palette_secondary font-black text-sm mb-4 tracking-widest">SERVICES</h4>
+                    <div class="flex flex-col gap-2">
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Social
+                                Media Ads</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Content
+                                Strategy</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Brand
+                                Identity</span></a>
+                        <a href="services.html"
+                            class="text-cp_text_tertiary opacity-60 hover:opacity-100 font-semibold text-sm"><span>Analytics</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-cp_palette_secondary font-black text-sm mb-4 tracking-widest">CONTACT</h4>
+                    <div class="flex flex-col gap-3">
+                        <span class="text-cp_text_tertiary opacity-60 font-semibold text-sm">456 Creative Blvd, Suite
+                            200<br>Los Angeles, CA 90028</span>
+                        <span class="text-cp_text_tertiary opacity-60 font-semibold text-sm">+1 (323) 555-0456</span>
+                        <span class="text-cp_text_tertiary opacity-60 font-semibold text-sm">hello@pulsemedia.co</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="border-t-2 border-white/20 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span class="text-cp_text_tertiary opacity-40 text-sm font-bold">2024 PULSE MEDIA. ALL RIGHTS
+                    RESERVED.</span>
+                <div class="flex gap-3">
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-fb-b/20/20" alt="Facebook" class="h-5 w-5"></a>
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-ig-b/20/20" alt="Instagram" class="h-5 w-5"></a>
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-li-b/20/20" alt="LinkedIn" class="h-5 w-5"></a>
+                    <a href="#"
+                        class="border-2 border-white/30 p-2 hover:border-cp_palette_secondary hover:bg-cp_palette_secondary"><img
+                            src="https://picsum.photos/seed/soc-tt-b/20/20" alt="TikTok" class="h-5 w-5"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            var animationTypes = {
+                'fade-up': { translateY: [60, 0], opacity: [0, 1] },
+                'fade-down': { translateY: [-60, 0], opacity: [0, 1] },
+                'fade-left': { translateX: [-60, 0], opacity: [0, 1] },
+                'fade-right': { translateX: [60, 0], opacity: [0, 1] },
+                'scale-up': { scale: [0.8, 1], opacity: [0, 1] },
+                'fade-in': { opacity: [0, 1] }
+            };
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                el.style.opacity = '0';
+            });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                group.querySelectorAll('[data-stagger-item]').forEach(function (item) {
+                    item.style.opacity = '0';
+                });
+            });
+
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var el = entry.target;
+                        var type = el.getAttribute('data-animate');
+                        var delay = parseInt(el.getAttribute('data-delay') || '0');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: el,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 800,
+                            easing: 'easeOutExpo',
+                            delay: delay
+                        });
+
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-animate]').forEach(function (el) {
+                observer.observe(el);
+            });
+
+            var staggerObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        var group = entry.target;
+                        var type = group.getAttribute('data-stagger-group') || 'fade-up';
+                        var items = group.querySelectorAll('[data-stagger-item]');
+                        var config = animationTypes[type] || animationTypes['fade-up'];
+
+                        anime({
+                            targets: items,
+                            translateY: config.translateY || [0, 0],
+                            translateX: config.translateX || [0, 0],
+                            scale: config.scale || [1, 1],
+                            opacity: config.opacity || [0, 1],
+                            duration: 800,
+                            easing: 'easeOutExpo',
+                            delay: anime.stagger(120)
+                        });
+
+                        staggerObserver.unobserve(group);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('[data-stagger-group]').forEach(function (group) {
+                staggerObserver.observe(group);
+            });
+        });
+    </script>
+</body>
+
+</html>
